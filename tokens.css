@@ -1,0 +1,60 @@
+/* AIES Customer App — generated from tokens.json */
+:root, [data-theme="export"] {
+  --primary: #148642;
+  --primary-hover: #0f6b34;
+  --primary-bg: #e7f6ec;
+  --accent: #1cbd5d;
+  --text: #101928;
+  --text-secondary: #475467;
+  --text-disabled: #98a2b3;
+  --on-primary: #ffffff;
+  --bg-container: #ffffff;
+  --bg-layout: #f9fafb;
+  --bg-disabled: #f2f4f7;
+  --border: #d0d5dd;
+  --border-subtle: #e4e7ec;
+  --error: #cf1322;
+  --error-hover: #a8071a;
+  --error-bg: #fff1f0;
+  --error-border: #ffa39e;
+  --info: #0958d9;
+  --info-bg: #e6f4ff;
+  --info-border: #91caff;
+  --warning: #ad6800;
+  --warning-bg: #fffbe6;
+  --warning-border: #ffe58f;
+  --success: #237804;
+  --success-bg: #f6ffed;
+  --success-border: #b7eb8f;
+  --neutral: #344054;
+  --neutral-bg: #f9fafb;
+  --promo: #531dab;
+  --promo-bg: #f9f0ff;
+  --mask: rgba(16,25,40,0.45);
+  --shadow-overlay: 0 6px 16px 0 rgba(0,0,0,0.08), 0 9px 28px 8px rgba(0,0,0,0.05);
+  --shadow-focus: 0 0 0 2px rgba(20,134,66,0.15);
+  --shadow-focus-error: 0 0 0 2px rgba(207,19,34,0.12);
+}
+[data-theme="import"] {
+  --primary: #ae5b00;
+  --primary-hover: #8c4a00;
+  --primary-bg: #fff4e6;
+  --accent: #f08829;
+  --shadow-focus: 0 0 0 2px rgba(174,91,0,0.15);
+}
+:root {
+  --space-xxs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --control-sm: 32px;
+  --control-md: 40px;
+  --control-lg: 44px;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}

@@ -1,0 +1,8 @@
+function docCopy(b){var t=b.closest('.doc-code').querySelector('code').textContent;var done=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)};
+ if(navigator.clipboard){navigator.clipboard.writeText(t).then(done,function(){fallback()})}else fallback();
+ function fallback(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');done()}catch(e){}a.remove()}}
+function docTheme(t,b){document.body.setAttribute('data-theme',t);document.querySelectorAll('.doc-theme button').forEach(function(x){x.classList.toggle('is-on',x===b)});try{localStorage.setItem('aiesDocTheme',t)}catch(e){}}
+function docFilter(q){q=(q||'').trim().toLowerCase();document.querySelectorAll('.doc-comp').forEach(function(a){a.classList.toggle('doc-hide',!!q&&a.getAttribute('data-name').indexOf(q)<0)});document.querySelectorAll('.doc-search').forEach(function(s){if(s.value!==q&&document.activeElement!==s)s.value=q})}
+(function(){try{var t=localStorage.getItem('aiesDocTheme');if(t){var b=[].slice.call(document.querySelectorAll('.doc-theme button')).filter(function(x){return x.textContent.toLowerCase()===t})[0];if(b)docTheme(t,b)}}catch(e){}
+ document.querySelectorAll('.doc-stage a[href]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault()})});
+ document.querySelectorAll('.doc-stage form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault()})});})();
