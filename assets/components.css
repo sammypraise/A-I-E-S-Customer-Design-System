@@ -97,7 +97,7 @@ body { margin: 0; font-family: var(--font-sans); background: var(--bg-container)
 .ai-tab:focus-visible { outline: 2px solid var(--primary); outline-offset: -2px; }
 
 /* Table */
-.ai-table { width: 100%; border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); overflow: hidden; background: var(--bg-container); }
+.ai-table { box-sizing: border-box; width: 100%; border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); overflow: hidden; background: var(--bg-container); }
 .ai-table table { width: 100%; border-collapse: collapse; }
 .ai-table th { text-align: left; font-weight: 500; background: var(--bg-layout); padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--border-subtle); }
 .ai-table td { padding: var(--space-sm) var(--space-md); border-bottom: 1px solid var(--border-subtle); }
@@ -713,8 +713,8 @@ body { margin: 0; font-family: var(--font-sans); background: var(--bg-container)
 .ai-wh { display: flex; flex-direction: column; gap: 2px; }
 .ai-wh-name { font-weight: 600; }
 .ai-wh-line { display: inline-flex; align-items: center; gap: 6px; color: var(--text-secondary); font-weight: 400; font-size: 13px; line-height: 20px; }
-.ai-items { display: flex; flex-direction: column; gap: var(--space-md); }
-.ai-items-desk { overflow-x: auto; }
+.ai-items { display: flex; flex-direction: column; gap: var(--space-md); container-type: inline-size; }
+.ai-items-desk { overflow: visible; }
 .ai-items-mob { display: none; }
 .ai-items-namecell { display: flex; flex-direction: column; }
 .ai-items-name { font-weight: 500; }
@@ -751,6 +751,7 @@ body { margin: 0; font-family: var(--font-sans); background: var(--bg-container)
 .ai-xcharge-sub { display: block; color: var(--text-secondary); font-size: 13px; line-height: 20px; }
 .ai-xcharge-amt { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-sm); }
 .ai-xcharge-amt strong { font-size: 16px; font-variant-numeric: tabular-nums; }
+@container (max-width: 640px) { .ai-items-desk { display: none; } .ai-items-mob { display: block; } }
 @media (max-width: 767px) {
   .ai-items-desk { display: none; }
   .ai-items-mob { display: block; }
