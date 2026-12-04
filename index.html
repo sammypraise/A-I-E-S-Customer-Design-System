@@ -22,6 +22,8 @@
 <h2>Rules worth keeping</h2>
 <ul>
 <li>Only use the variables in <code>tokens.css</code> for colour and spacing; don’t hard-code hex values.</li>
+<li>Export green text and links go on white only. On the grey page background or the green tint, use <code>var(--primary-hover)</code> for text. A contrast checker will flag the green on grey; that pairing isn’t used, so the warning is expected. A slightly darker green (<code>#117d3c</code>) that passes everywhere is awaiting approval. Because everything uses the variables, adopting it will be a one-line change in <code>tokens.css</code>.</li>
+<li>Alerts: gold <code>correction</code> for things the customer must fix; red <code>error</code> only for problems on our side. Error text under fields stays red.</li>
 <li>One primary button per view.</li>
 <li>The red asterisk goes after the label.</li>
 <li>Touch targets are at least 44px on phones; the CSS handles this at 575px and below.</li>
