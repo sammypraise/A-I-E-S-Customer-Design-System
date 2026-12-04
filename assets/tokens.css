@@ -1,7 +1,7 @@
 /* AIES Customer App — generated from tokens.json */
 :root, [data-theme="export"] {
-  --primary: #148642;
-  --primary-hover: #0f6b34;
+  --primary: #57be5f;
+  --primary-hover: #46a64e;
   --primary-bg: #e7f6ec;
   --accent: #1cbd5d;
   --text: #101928;
@@ -32,10 +32,11 @@
   --promo-bg: #f9f0ff;
   --mask: rgba(16,25,40,0.45);
   --shadow-overlay: 0 6px 16px 0 rgba(0,0,0,0.08), 0 9px 28px 8px rgba(0,0,0,0.05);
-  --shadow-focus: 0 0 0 2px rgba(20,134,66,0.15);
+  --shadow-focus: 0 0 0 2px rgba(87,190,95,0.2);
   --shadow-focus-error: 0 0 0 2px rgba(207,19,34,0.12);
 }
-/* Import, current: the live app's orange. White text on it is 2.54:1 (fails AA); see the proposed palette. */
+/* Export, current: #57be5f. White text on it is 2.35:1 (fails AA); see the proposed palette.
+   Import, current: the live app's orange. White text on it is 2.54:1 (fails AA); see the proposed palette. */
 [data-theme="import"] {
   --primary: #f08829;
   --primary-hover: #d4701a;
@@ -46,11 +47,11 @@
 /* Proposed palette (awaiting approval): add data-palette="proposed" on the same element as data-theme or any ancestor.
    Once approved, these values replace the current ones above and the proposed blocks are deleted. */
 [data-palette="proposed"], [data-palette="proposed"] [data-theme="export"], [data-palette="proposed"][data-theme="export"] {
-  --primary: #117d3c;
-  --primary-hover: #0e6430;
+  --primary: #148642;
+  --primary-hover: #0f6b34;
   --primary-bg: #e7f6ec;
   --accent: #1cbd5d;
-  --shadow-focus: 0 0 0 2px rgba(17,125,60,0.15);
+  --shadow-focus: 0 0 0 2px rgba(20,134,66,0.15);
 }
 [data-palette="proposed"] [data-theme="import"], [data-palette="proposed"][data-theme="import"] {
   --primary: #ae5b00;
