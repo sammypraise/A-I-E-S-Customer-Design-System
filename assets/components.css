@@ -487,14 +487,21 @@ body { margin: 0; font-family: var(--font-sans); background: var(--bg-container)
 .ai-radio-desc { margin-top: 2px; }
 
 /* Steps, horizontal (Ant Steps) */
-.ai-steps-h { flex-direction: row; align-items: center; gap: 0; }
-.ai-steps-h .ai-step { flex: 1 1 0; align-items: center; padding: 0; gap: var(--space-xs); min-width: 0; }
+.ai-steps-h { flex-direction: row; align-items: center; gap: 0; container-type: inline-size; }
+.ai-steps-h .ai-step { flex: 1 1 auto; align-items: center; padding: 0; gap: var(--space-xs); min-width: 0; }
 .ai-steps-h .ai-step:last-child { flex: none; }
-.ai-steps-h .ai-step:not(:last-child)::after { position: static; flex: 1; height: 1px; width: auto; margin: 0 var(--space-sm); background: var(--border); }
+.ai-steps-h .ai-step:not(:last-child)::after { position: static; flex: 1; height: 1px; width: auto; margin: 0 var(--space-sm); min-width: 16px; background: var(--border); }
 .ai-steps-h .ai-step-finish:not(:last-child)::after { background: var(--primary); }
-.ai-steps-h .ai-step-content { flex: none; padding-top: 0; }
-.ai-steps-h .ai-step-title { white-space: nowrap; font-weight: 500; }
+.ai-steps-h .ai-step-content { flex: 0 1 auto; min-width: 0; padding-top: 0; }
+.ai-steps-h .ai-step-title { white-space: normal; overflow-wrap: normal; line-height: 1.3; font-weight: 500; }
 .ai-steps-h .ai-step-wait .ai-step-title { font-weight: 400; }
+@container (max-width: 940px) {
+  .ai-steps-h .ai-step-content { display: none; }
+  .ai-steps-h .ai-step-process .ai-step-content { display: block; }
+  .ai-steps-h .ai-step-process .ai-step-title { white-space: nowrap; }
+  .ai-steps-h .ai-step:not(:last-child)::after { margin: 0 var(--space-xxs); min-width: 8px; }
+  .ai-steps-h .ai-step-process { flex: 1 0 auto; }
+}
 .ai-step-btn { display: inline-flex; align-items: center; gap: var(--space-xs); padding: 0; border: 0; background: transparent; font: inherit; color: inherit; cursor: pointer; border-radius: var(--radius-sm); }
 .ai-step-btn:hover .ai-step-title { color: var(--primary); }
 .ai-step-btn:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
