@@ -76,3 +76,8 @@
   --control-lg: 44px;
   --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
+
+/* Phones: default controls grow to 44px so they are easier to tap. Small (32px) controls are unchanged. */
+@media (max-width: 575px) {
+  :root { --control-md: 44px; }
+}
