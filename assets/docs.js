@@ -6,3 +6,6 @@ function docFilter(q){q=(q||'').trim().toLowerCase();document.querySelectorAll('
 (function(){try{var t=localStorage.getItem('aiesDocTheme');if(t){var b=[].slice.call(document.querySelectorAll('.doc-theme button')).filter(function(x){return x.textContent.toLowerCase()===t})[0];if(b)docTheme(t,b)}}catch(e){}
  document.querySelectorAll('.doc-stage a[href]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault()})});
  document.querySelectorAll('.doc-stage form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault()})});})();
+function docCopyText(b,t){var done=function(){b.classList.add('is-copied');var s=b.querySelector('span');if(s){s.textContent='Copied';setTimeout(function(){s.textContent='Copy';b.classList.remove('is-copied')},1400)}};
+ if(navigator.clipboard){navigator.clipboard.writeText(t).then(done,fb)}else fb();
+ function fb(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');done()}catch(e){}a.remove()}}
