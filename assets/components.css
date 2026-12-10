@@ -612,6 +612,11 @@ body { margin: 0; font-family: var(--font-sans); background: var(--bg-container)
 .ai-upload-drop:disabled .ai-upload-icon { color: var(--text-secondary); }
 .ai-upload-title { font-size: 14px; line-height: 22px; }
 .ai-upload-hint { font-size: 13px; line-height: 20px; color: var(--text-secondary); }
+.ai-upload-btnrow { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; border-radius: var(--radius-md); }
+.ai-upload-btnrow.is-over { outline: 1px dashed var(--primary); outline-offset: 4px; background: var(--primary-bg); }
+.ai-upload-btn { flex: none; }
+.ai-upload-btn.is-error { border-color: var(--error); color: var(--error); }
+.ai-upload-btnrow .ai-upload-hint { min-width: 0; }
 .ai-upload-file { display: flex; align-items: center; gap: 8px; padding: 4px 4px 4px 12px; border: 1px solid var(--border-subtle); border-radius: var(--radius-md); background: var(--bg-container); min-height: 40px; box-sizing: border-box; }
 .ai-upload-file.is-error { border-color: var(--error); }
 .ai-upload-file-icon { flex: none; color: var(--primary); display: grid; place-content: center; }
