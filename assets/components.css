@@ -444,6 +444,14 @@ body { margin: 0; font-family: var(--font-sans); background: var(--bg-container)
 .ai-status-default .ai-status-btn { color: var(--neutral); background: var(--bg-disabled); }
 .ai-tooltip { position: absolute; top: calc(100% + 6px); left: 0; z-index: 30; width: max-content; max-width: 220px; padding: 6px 8px; border-radius: var(--radius-md); background: rgba(16,25,40,.92); color: #fff; font-size: 12px; line-height: 18px; white-space: normal; box-shadow: var(--shadow-overlay); }
 .ai-status.is-right .ai-tooltip { left: auto; right: 0; }
+.ai-popover { position: relative; display: inline-flex; }
+.ai-popover-btn { display: inline-flex; align-items: center; gap: 4px; padding: 0; border: 0; background: none; font: inherit; color: inherit; cursor: help; white-space: nowrap; }
+.ai-popover-btn:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; border-radius: 4px; }
+.ai-popover-icon { color: var(--primary); }
+.ai-popover-panel { position: absolute; top: calc(100% + 6px); left: 0; z-index: 30; width: max-content; min-width: 160px; max-width: 280px; padding: 12px; border-radius: var(--radius-lg); background: var(--bg-container); color: var(--text); box-shadow: var(--shadow-overlay); font-size: 14px; line-height: 22px; white-space: normal; text-align: left; }
+.ai-popover.is-right .ai-popover-panel { left: auto; right: 0; }
+.ai-popover-title { margin-bottom: 4px; color: var(--text-secondary); font-size: 12px; line-height: 20px; font-weight: 600; }
+.ai-popover-body ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 4px; }
 
 /* Collapse (Ant Collapse, single panel) */
 .ai-collapse { border-radius: var(--radius-md); }
@@ -454,8 +462,8 @@ body { margin: 0; font-family: var(--font-sans); background: var(--bg-container)
 
 /* ShipmentCard (mobile shipment list) */
 .ai-shipcard { display: flex; flex-direction: column; gap: var(--space-sm); padding: var(--space-md); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); background: var(--bg-container); min-width: 0; }
-.ai-shipcard-head { display: flex; justify-content: space-between; align-items: center; gap: var(--space-xs); }
-.ai-shipcard-id { font-weight: 600; overflow-wrap: anywhere; }
+.ai-shipcard-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px var(--space-xs); }
+.ai-shipcard-id { font-weight: 600; white-space: nowrap; }
 .ai-shipcard-row { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-sm); }
 .ai-shipcard-dest, .ai-shipcard-pay { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .ai-shipcard-pay { align-items: flex-end; flex: none; }
