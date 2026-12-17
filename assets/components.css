@@ -199,6 +199,9 @@ body { margin: 0; font-family: var(--font-sans); background: var(--bg-container)
 .ai-icon-btn { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border: 0; border-radius: var(--radius-sm); background: transparent; color: var(--text-secondary); cursor: pointer; }
 .ai-icon-btn:hover { background: var(--bg-disabled); color: var(--text); }
 .ai-icon-btn:focus-visible { outline: 2px solid var(--primary); outline-offset: 1px; }
+.ai-copy-btn-sm { width: 20px; height: 20px; }
+.ai-copy-btn.is-copied { color: var(--success); }
+@media (pointer: coarse) { .ai-copy-btn-sm { width: 32px; height: 32px; margin: -6px; } }
 
 /* Card */
 .ai-card { background: var(--bg-container); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: var(--space-lg); min-width: 0; box-sizing: border-box; }
@@ -464,6 +467,7 @@ body { margin: 0; font-family: var(--font-sans); background: var(--bg-container)
 .ai-shipcard { display: flex; flex-direction: column; gap: var(--space-sm); padding: var(--space-md); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); background: var(--bg-container); min-width: 0; }
 .ai-shipcard-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px var(--space-xs); }
 .ai-shipcard-id { font-weight: 600; white-space: nowrap; }
+.ai-shipcard-idwrap, .ai-shipcard-track { display: inline-flex; align-items: center; gap: 4px; }
 .ai-shipcard-row { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-sm); }
 .ai-shipcard-dest, .ai-shipcard-pay { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .ai-shipcard-pay { align-items: flex-end; flex: none; }
